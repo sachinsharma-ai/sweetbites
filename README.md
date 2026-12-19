@@ -2,7 +2,7 @@
 
 A web application enabling users to discover, order, and track sweets and food online.
 
-**Live demo:** https://muse.ai/s/sweetbites-rxn6tyrxpvxz1n/unpKiRD-r0_cTLK3WUf_rHZqFz_v16hQkkcUv8hEzco
+**Live demo:** https://sachinsharma-ai.github.io/sweetbites/
 
 ## Features
 - 18 dishes across sweets (250g/500g/1kg portions), chaat, mains and desserts
@@ -19,5 +19,5 @@ Open `index.html` in any modern browser. No build step or dependencies.
 
 ## Author
 Sachin Sharma — B.Tech CSE, Jaipur National University (Class of 2028)
-Portfolio: https://muse.ai/s/sachin-sharma-portfolio-xkt6txzxcxgrxkxkxm/J7giHB-o4d7OAMGW0TwOIF90z3LX19EKsQuQ8opmVes
+Portfolio: https://sachinsharma-ai.github.io/
 GitHub: https://github.com/sachinsharma-ai
